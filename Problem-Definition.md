@@ -17,7 +17,7 @@ Need statement: To make the ball launcher using servo and dc motor
 |10.|launch the ball|50 meter|function|
 |11.|speed controlling|moderate|function|
 |12.|Does it has indicating the signal|Indicating the signal|function|
-|13.|working on battrey\electricity|battrey|function|
+|13.|working on battrey\electricity|electricity|function|
 
 ## 2.Problem definition
 Design a automatic ball launcher machine which should be portable and able to launch the table tennis ball and user friendly, The machine should be able launch the 10 balls per minute and this machine should be manufactured within two months,the dimensions needed are size of machine should be 1.5*1.5*1.5 feet and weight of machine is less than 2 kg,
