@@ -88,12 +88,12 @@ RF connectors – are used to carry radio frequency signals between circuits, te
 A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.[30]. A coil of wire with a current running through it generates an electromagnetic field aligned with the center of the coil. The direction and magnitude of the magnetic field produced by the coil can be changed with the direction and magnitude of the current flowing through it. A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.
 ![DC motor](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
 ## References
-[ball launcher](https://youtu.be/NclLwH7eyns)
+(https://youtu.be/NclLwH7eyns)
 
-[tennis ball machine](https://youtu.be/klZmhMJQYtU)
+(https://youtu.be/klZmhMJQYtU)
 
-[tennis ball launcher](https://youtu.be/2pZU_Rwc32E)
+(https://youtu.be/2pZU_Rwc32E)
 
-[ball launcher](https://youtu.be/uzPdf6b3I7E)
+(https://youtu.be/uzPdf6b3I7E)
 
-[ball launcher](https://youtu.be/oZjx7F1doGs)
+(https://youtu.be/oZjx7F1doGs)
