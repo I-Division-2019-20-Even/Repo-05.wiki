@@ -97,3 +97,19 @@ A geared DC Motor has a gear assembly attached to the motor. The speed of motor 
 (https://youtu.be/uzPdf6b3I7E)
 
 (https://youtu.be/oZjx7F1doGs)
+# FUNCTION TREE
+## MAIN FUNCTIONS 
+|sl.no|HANDLING THE BALL(HANDLING UNIT)|SENSING THE BALL(SENSING UNIT)|LAUNCHING THE BALL(LAUNCHING UNIT)|
+|-----|-----------------|----------------|------------------|
+|1|STORES THE BALL|GIVES SIGNAL OF BALL PASSING|ABLE TO CONTROL SPEED OF MACHINE|
+|2|ALLOW THE BALL TO PASS|GIVES SIGNAL TO USER OF EMPTY BALLS|ROTATION OF LAUNCHER AT GIVEN SPEED|
+|3|HOLDING AND RELEASING THE BALL|COUNT THE NUMBER OF BALLS|PROJECT THE BALL TO REQUIRED DISTANCE|
+|4|    |     |PROJECT AT GIVEN ANGLE|
+|5|    |      |LAUNCHING THE NUMBER OF BALLS AT GIVEN TIME|
+# FUNCTIONS AND MEANS
+|SL NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|-----|--------|------|------|------|------|
+|1|HANDLING THE BALL|ROBOTIC CLAMP ![](https://cdn.thingiverse.com/renders/92/95/47/69/20/8fe4e0c74edb0b3cfa39140381923350_preview_featured.jpg)|ROBOTIC ARM ![](https://rassoft.net/rassoftshop/1281-large_default/aluminium-robot-6-dof-arm-mechanical-robotic-arm-clamp-claw-mount-kit-and-servos-and-controller-for-arduino.jpg)|MECHANICAL ARM ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/2c4000bd30abd1d5cc2cf179f11e90cb/large.jpg)|CYLINDRICALPIPE ![](https://smhttp-ssl-18627.nexcesscdn.net/wp-content/uploads/2018/05/tube-bending-UK.jpg)|
+|2|SENSING BALL|IR SENSOR|ULTRASONIC SENSOR|PHOTOELECTRIC SENSOR|
+|3|LAUNCHING THE BALL|STEPPER MOTOR|DC MOTOR|SERVO MOTOR|
+|4|BALL EMPTY INDICATOR|LED LIGHT|BEEP SOUND|BUZZER SOUND|
