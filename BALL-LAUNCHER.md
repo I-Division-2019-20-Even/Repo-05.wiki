@@ -1,4 +1,15 @@
+# NEED STATEMENT
+## Decathlon Hubli is introducing a new gaming arena for novice players. It needs automatic ball launching machines for various ball-games.
+
 Welcome to Ball Launcher, it is an innovative piece of training equipment. With a full range of elevation, ping pong ball launches,The perfect through-ball to be finished.
+## WHAT ARE THE EXISTING SOLUTIONS. 
+![](https://image.made-in-china.com/2f0j00nIeGuPhggrbB/Popular-Tennis-Training-Machine-Intelligent-Tennis-Ball-Launcher-for-Teaching-in-Family-Club-School-with-Battery.jpg)
+
+The majority of tennis ball launcher machines on the market operate using counter-rotating wheels. When the machine is turned on an electric fan draws in outside air which is then pushed into the canister. To protect the fan motor from debris the air passes through a slab of foam as well as a screen barrier.
+
+An electric motor powered hopper is used to channel balls into the landing area.
+
+During this process the wheels squeeze the balls and put them under intense pressure, thus forcing them into a circular tube which leads to a small opening. This soft, rubbery circular area is called a detent. When the ball is lodged in the detent it creates an airtight seal at the end of the tube. Simultaneously, a plastic flap falls over the entrance which causes pressure to mount.
 ## principle
 With the help of stero motor we can easily launch the ball,the working principle is "when the stero motor rotates the connecting rod pushes the ball kept so it will be projected "
 
@@ -110,6 +121,7 @@ A geared DC Motor has a gear assembly attached to the motor. The speed of motor 
 |SL NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|--------|------|------|------|------|
 |1|HANDLING THE BALL|ROBOTIC CLAMP ![](https://cdn.thingiverse.com/renders/92/95/47/69/20/8fe4e0c74edb0b3cfa39140381923350_preview_featured.jpg)|ROBOTIC ARM ![](https://rassoft.net/rassoftshop/1281-large_default/aluminium-robot-6-dof-arm-mechanical-robotic-arm-clamp-claw-mount-kit-and-servos-and-controller-for-arduino.jpg)|MECHANICAL ARM ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/2c4000bd30abd1d5cc2cf179f11e90cb/large.jpg)|CYLINDRICALPIPE ![](https://smhttp-ssl-18627.nexcesscdn.net/wp-content/uploads/2018/05/tube-bending-UK.jpg)|
-|2|SENSING BALL|IR SENSOR|ULTRASONIC SENSOR|PHOTOELECTRIC SENSOR|
-|3|LAUNCHING THE BALL|STEPPER MOTOR|DC MOTOR|SERVO MOTOR|
-|4|BALL EMPTY INDICATOR|LED LIGHT|BEEP SOUND|BUZZER SOUND|
+|2|SENSING BALL|IR SENSOR ![](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SL1000_.jpg)| ULTRASONIC SENSOR![](https://images-na.ssl-images-amazon.com/images/I/81g9hfoOqZL._SL1500_.jpg)|PHOTOELECTRIC SENSOR ![](https://5.imimg.com/data5/XW/CH/MY-1526253/photoelectric-sensors-500x500.jpg)|
+|3|LAUNCHING THE BALL| STEPPER MOTOR![](https://potentiallabs.com/cart/image/cache/catalog/Stepper_motor-800x800.jpg)|SERVO MOTOR ![](https://www.jsumo.com/sg90-micro-servo-motor-1683-65-B.jpg)|DC MOTOR ![](https://imgaz1.staticbg.com/thumb/large/oaupload/banggood/images/D6/C2/ca93419d-da0f-420b-bc86-1eb04ec5dcf1.JPG)|
+|4|BALL EMPTY INDICATOR|LED LIGHT ![](https://n3.sdlcdn.com/imgs/h/s/d/DC-Micro-Motor-Small-LED-SDL171086543-6-7e33f.jpeg)|BEEP SOUND ![](https://i.ytimg.com/vi/RPfCZhvj1Ng/maxresdefault.jpg)|BUZZER SOUND ![](https://ae01.alicdn.com/kf/HTB13pk4jfNNTKJjSspfq6zXIFXaN/10PCS-TMB09A03-3V-Integrated-Active-buzzer-sound-9-5mm.jpg)|
+
