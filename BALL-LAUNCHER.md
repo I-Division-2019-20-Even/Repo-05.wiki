@@ -3,14 +3,22 @@
 
 Welcome to Ball Launcher, it is an innovative piece of training equipment. With a full range of elevation, ping pong ball launches,The perfect through-ball to be finished.
 ## WHAT ARE THE EXISTING SOLUTIONS. 
-![](https://image.made-in-china.com/2f0j00nIeGuPhggrbB/Popular-Tennis-Training-Machine-Intelligent-Tennis-Ball-Launcher-for-Teaching-in-Family-Club-School-with-Battery.jpg)
+![](https://image.made-in-china.com/2f0j00nIeGuPhggrbB/Popular-Tennis-Training-Machine-Intelligent-Tennis-Ball-Launcher-for-Teaching-in-Family-Club-School-with-Battery.jpg) 
+![](https://upload.wikimedia.org/wikipedia/commons/2/24/Pitching_machine.jpg)
 
 The majority of tennis ball launcher machines on the market operate using counter-rotating wheels. When the machine is turned on an electric fan draws in outside air which is then pushed into the canister. To protect the fan motor from debris the air passes through a slab of foam as well as a screen barrier.
 
 An electric motor powered hopper is used to channel balls into the landing area.
 
 During this process the wheels squeeze the balls and put them under intense pressure, thus forcing them into a circular tube which leads to a small opening. This soft, rubbery circular area is called a detent. When the ball is lodged in the detent it creates an airtight seal at the end of the tube. Simultaneously, a plastic flap falls over the entrance which causes pressure to mount.
-## principle
+## HOW IT WORKS.
+The main mechanism of the machine consists of two heavy wheels, between 30 and 50 cm in diameter, fitted with solid or pneumatic rubber tyres, each driven by its own electric motor. These are mounted in a frame such that the wheels are in the same plane, about 7 cm apart (slightly less than the diameter of a cricket ball). A ball joint allows the machine a wide range of movement. The whole assembly is mounted on a sturdy tripod or other frame so that the plane of the wheels is roughly at the height that a typical bowler would release the ball. A chute delivers the ball between the wheels, protecting the coach’s hands.
+
+The motors are typically powered by a car battery, and turn in opposite directions. A controller allows variation of the speed of each wheel, allowing the machine to be slowed down for less experienced batsmen, or when the motors are not running at the same speed, swing or spin bowling can be simulated.
+
+These machines will work with any ball of roughly the right size and weight, such as normal cricket balls or tennis balls. However, they usually work best with their own balls, bowling machine balls which are made of hard plastic, and are covered in dimples. These dimples are to help with the swinging characteristics when this type of delivery is desired.
+
+# PRINCIPLE
 With the help of stero motor we can easily launch the ball,the working principle is "when the stero motor rotates the connecting rod pushes the ball kept so it will be projected "
 
 we can use servo motor data shee i.e.
@@ -23,6 +31,7 @@ Tiny and lightweight with high output power. Servo can rotate approximately 180 
 but smaller. You can use any servo code, hardware or library to control these servos. Good for beginners who want to make stuff move without building a
 motor controller with feedback & gear box, especially since it will fit in small places. It comes with a 3 horns (arms) and hardware
 
+
 we use the following equipments for project:
 
 |sl.no|Component name|price|link|
@@ -32,6 +41,7 @@ we use the following equipments for project:
 |3.|ping pong balls|220|http://dl.flipkart.com/dl/cosco-stiga-cup-ping-pong-table-tennis-ball/p/itmf3umv5tt3pwng?pid=BALEZTF36FUXTYHG&cmpid=product.share.pp|
 |4.|Speed controller|199|https://www.amazon.in/dp/B00ZCI3ENU/ref=cm_sw_r_wa_awdo_t1_P9ckEbQEDFX5Y|
 |5.|IR sensor|149|http://dl.flipkart.com/dl/sunrobotics-ir-infrared-obstacle-avoidance-sensor-module/p/itmf2nn7ytyfe5uf?pid=ETYF2MTN9RF24GF3&cmpid=product.share.pp|
+|6.|total cost| 1692|
 ## 1. INTRODUCTION 
 
 The purpose of this project is to innovate a low-cost table tennis robot with unique control system. Currently, the available table tennis robots are very expensive, and almost all of them are with wired controller where the player himself cannot control the machine when training sessions. A new design and concept are developed in order to solve these problems. This innovation called automated table tennis launcher, a self-table tennis training kit prototype which is integrated with a microcontroller better known as Arduino. A 3D virtual prototype is developed by using SolidWorks software before the fabrication process and tested for function ability. The machine is being tested and analyzed in terms of ball speed, ball shooting coverage, feeding rate and shooting distance. The results show reliable data where this machine could develop a player's ability to return the ball with proper strokes as well as improve the player's reaction. Furthermore, this machine is considerably very cheap for its function compared to the currently marketed products. As a conclusion, this automated table tennis launcher able to function as expected and can perform better when fabricated into the real products by using the customized size for every part.
@@ -98,6 +108,14 @@ RF connectors – are used to carry radio frequency signals between circuits, te
 ## DC Geared Motor
 A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.[30]. A coil of wire with a current running through it generates an electromagnetic field aligned with the center of the coil. The direction and magnitude of the magnetic field produced by the coil can be changed with the direction and magnitude of the current flowing through it. A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.
 ![DC motor](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
+## IR SENSOR
+![](https://robokits.co.in/bmz_cache/b/b77208bad553beb6f3304b551d8ccaa8.image.1066x800.jpg)
+The frequency range of infrared is higher than microwave and lesser than visible light.
+
+For optical sensing and optical communication, photo optics technologies are used in the near infrared region as the light is less complex than RF when implemented as a source of signal. Optical wireless communication is done with IR data transmission for short range applications.
+
+An infrared sensor emits and/or detects infrared radiation to sense its surroundings.
+
 ## References
 (https://youtu.be/NclLwH7eyns)
 
@@ -108,15 +126,48 @@ A geared DC Motor has a gear assembly attached to the motor. The speed of motor 
 (https://youtu.be/uzPdf6b3I7E)
 
 (https://youtu.be/oZjx7F1doGs)
+
+
+## Function clustering
+
+#MAIN FUNCTIONS
+
+1.Ball storing and handling unit
+
+2.Ball launching unit 
+
+3.Interface unit
+
+4.Casing
+
+
+## FUNCTIONS OF BALL LAUNCHER
+
+1.Storing the balls
+
+2.Allow the balls at particular intervals 
+
+3.Speed controller
+
+4.Indicate the ball passing
+
+5.Rotation of wheels to launch the balls 
+
+6.Launch the ball in given direction
+
+7.If the balls are not available giving signal to the user
+
+
 # FUNCTION TREE
-## MAIN FUNCTIONS 
-|sl.no|HANDLING THE BALL(HANDLING UNIT)|SENSING THE BALL(SENSING UNIT)|LAUNCHING THE BALL(LAUNCHING UNIT)|
+## MOR****PHOLOGICAL CHART 
+|sl.no|HANDLING THE BALL|SENSING THE BALL|LAUNCHING THE BALL|
 |-----|-----------------|----------------|------------------|
 |1|STORES THE BALL|GIVES SIGNAL OF BALL PASSING|ABLE TO CONTROL SPEED OF MACHINE|
 |2|ALLOW THE BALL TO PASS|GIVES SIGNAL TO USER OF EMPTY BALLS|ROTATION OF LAUNCHER AT GIVEN SPEED|
 |3|HOLDING AND RELEASING THE BALL|COUNT THE NUMBER OF BALLS|PROJECT THE BALL TO REQUIRED DISTANCE|
 |4|    |     |PROJECT AT GIVEN ANGLE|
 |5|    |      |LAUNCHING THE NUMBER OF BALLS AT GIVEN TIME|
+
 # FUNCTIONS AND MEANS
 |SL NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|--------|------|------|------|------|
@@ -124,4 +175,5 @@ A geared DC Motor has a gear assembly attached to the motor. The speed of motor 
 |2|SENSING BALL|IR SENSOR ![](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SL1000_.jpg)| ULTRASONIC SENSOR![](https://images-na.ssl-images-amazon.com/images/I/81g9hfoOqZL._SL1500_.jpg)|PHOTOELECTRIC SENSOR ![](https://5.imimg.com/data5/XW/CH/MY-1526253/photoelectric-sensors-500x500.jpg)|
 |3|LAUNCHING THE BALL| STEPPER MOTOR![](https://potentiallabs.com/cart/image/cache/catalog/Stepper_motor-800x800.jpg)|SERVO MOTOR ![](https://www.jsumo.com/sg90-micro-servo-motor-1683-65-B.jpg)|DC MOTOR ![](https://imgaz1.staticbg.com/thumb/large/oaupload/banggood/images/D6/C2/ca93419d-da0f-420b-bc86-1eb04ec5dcf1.JPG)|
 |4|BALL EMPTY INDICATOR|LED LIGHT ![](https://n3.sdlcdn.com/imgs/h/s/d/DC-Micro-Motor-Small-LED-SDL171086543-6-7e33f.jpeg)|BEEP SOUND ![](https://i.ytimg.com/vi/RPfCZhvj1Ng/maxresdefault.jpg)|BUZZER SOUND ![](https://ae01.alicdn.com/kf/HTB13pk4jfNNTKJjSspfq6zXIFXaN/10PCS-TMB09A03-3V-Integrated-Active-buzzer-sound-9-5mm.jpg)|
+
 
