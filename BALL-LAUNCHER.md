@@ -159,7 +159,7 @@ An infrared sensor emits and/or detects infrared radiation to sense its surround
 
 
 # FUNCTION TREE
-## MOR****PHOLOGICAL CHART 
+## MORPHOLOGICAL CHART 
 |sl.no|HANDLING THE BALL|SENSING THE BALL|LAUNCHING THE BALL|
 |-----|-----------------|----------------|------------------|
 |1|STORES THE BALL|GIVES SIGNAL OF BALL PASSING|ABLE TO CONTROL SPEED OF MACHINE|
