@@ -18,6 +18,9 @@ Need statement: To make the ball launcher using servo and dc motor
 |11.|speed controlling|moderate|function|
 |12.|Does it has indicating the signal|Indicating the signal|function|
 |13.|working on battrey\electricity|electricity|function|
+## objectives
+1. Is it automatic\manual automatic.
+2.What is the size of the ball|ping pong ball
 
 ## 2.Problem definition
 Design a automatic ball launcher machine which should be portable and should launch the ping pong ball and user friendly, The machine should launch the 10 balls per minute and this machine should be manufactured within two months,the dimensions of machine should be 1.5*1.5*1.5 feet and weight of machine is less than 2 kg,and it
