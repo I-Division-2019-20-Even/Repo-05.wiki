@@ -19,25 +19,25 @@
 |CONCEPTS|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--------|----------|-----------|-------------|
 |CONCEPT 1|          |  | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| |PORTABILITY|0| | 
+| |SEMI AUTOMATIC|- | | 
+| |COST|+| | 
+| |EASE OF USE|++| | 
 | CONCEPT 2| | | | 
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| CONCEPT 3| | | | 
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| CONCEPT 4| | | | 
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| | PORTABILITY|- | | 
+| |SEMI AUTOMATIC |+ | | 
+| |COST |0 | | 
+| |EASE OF USE |+ | | 
+| CONCEPT 3 || | |  
+| |PORTABILITY |0 | | 
+| |SEMI AUTOMATIC |- | | 
+| |COST |+ | | 
+| |EASE OF USE |0 | | 
+| CONCEPT 4| | | | | 
+| |PORTABILITY |DATUM | | 
+| |SEMI AUTOMATIC |DATUM  | |
+| |COST |DATUM | | 
+| |EASE OF USE |DATUM | | 
 
 # SELECTED DESIGN.
 ![WhatsApp Image 2020-02-04 at 9 05 55 PM (1)](https://user-images.githubusercontent.com/60043925/73766606-436e6500-479c-11ea-8c3d-49bfe9ad9e2d.jpeg)
