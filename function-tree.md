@@ -1,31 +1,24 @@
 ## Function clustering
 
-#MAIN FUNCTIONS
+# SUB SYSTEMS IDENTIFIED
+|SL NO|SUB FUNCTIONS|
+|-----|---------|
+|1.|Ball storing and handling unit|
+|2.|Sensing unit |
+|3.|Launching unit|
 
-1.Ball storing and handling unit
-
-2.Ball launching unit 
-
-3.Interface unit
-
-4.Casing
 
 
 ## ESTABLISHING FUNCTIONS 
-
-1.Storing the balls
-
-2.Allow the balls at particular intervals 
-
-3.Speed controller
-
-4.Indicate the ball passing
-
-5.Rotation of wheels to launch the balls 
-
-6.Launch the ball in given direction
-
-7.If the balls are not available giving signal to the user
+|SL NO|FUNCTIONS|
+|-----|---------|
+|1.|Storing the balls|
+|2.|Allow the balls at particular intervals|
+|3.|Speed controller|
+|4.|Indicate the ball passing|
+|5.|Rotation of wheels to launch the balls|
+|6.|Launch the ball in given direction|
+|7.|If the balls are not available giving signal to the user|
 
 
 # FUNCTION TREE
