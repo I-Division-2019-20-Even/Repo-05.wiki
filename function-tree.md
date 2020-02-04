@@ -1,9 +1,10 @@
 # FUNCTION TREE
 ## FUNCTION TREE OF BALL LAUNCHER 
-![Screenshot (7)](https://user-images.githubusercontent.com/59964581/73768890-cf35c080-479f-11ea-9908-95ceb59271b8.png))
+![Screenshot (7)](https://user-images.githubusercontent.com/59964581/73768890-cf35c080-479f-11ea-9908-95ceb59271b8.png)
 
 
 ## Function clustering
+![Untitled (Recovered) (2)](https://user-images.githubusercontent.com/59964581/73769390-921dfe00-47a0-11ea-8a52-2f17ae170db8.png)
 
 
 # SUB SYSTEMS IDENTIFIED
