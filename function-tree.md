@@ -11,7 +11,7 @@
 4.Casing
 
 
-## FUNCTIONS OF BALL LAUNCHER
+## ESTABLISHING FUNCTIONS 
 
 1.Storing the balls
 
@@ -37,7 +37,7 @@
 |4|    |     |PROJECT AT GIVEN ANGLE|
 |5|    |      |LAUNCHING THE NUMBER OF BALLS AT GIVEN TIME|
 
-# MORPHOLOGICAL CHART
+# MORPHOLOGICAL CHART ESTABLISHING FUNCTIONS
 |SL NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|--------|------|------|------|------|
 |1|HANDLING THE BALL|ROBOTIC CLAMP ![](https://cdn.thingiverse.com/renders/92/95/47/69/20/8fe4e0c74edb0b3cfa39140381923350_preview_featured.jpg)|ROBOTIC ARM ![](https://rassoft.net/rassoftshop/1281-large_default/aluminium-robot-6-dof-arm-mechanical-robotic-arm-clamp-claw-mount-kit-and-servos-and-controller-for-arduino.jpg)|MECHANICAL ARM ![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/2c4000bd30abd1d5cc2cf179f11e90cb/large.jpg)|CYLINDRICALPIPE ![](https://smhttp-ssl-18627.nexcesscdn.net/wp-content/uploads/2018/05/tube-bending-UK.jpg)|
