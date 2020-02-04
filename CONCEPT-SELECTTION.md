@@ -14,3 +14,28 @@
 |SEMI AUTOMATIC|8|-|+|-|DATUM |
 |COST|7|+|0|+|DATUM|
 |EASE OF USE|6|++|+|0|DATUM|
+
+# JUSTIFICATIONS
+|CONCEPTS|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
+|--------|----------|-----------|-------------|
+|CONCEPT 1|          |  | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| CONCEPT 2| | | | 
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| CONCEPT 3| | | | 
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| CONCEPT 4| | | | 
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+SELECTED DESIGN
