@@ -1,4 +1,10 @@
+# FUNCTION TREE
+## FUNCTION TREE OF BALL LAUNCHER 
+![Screenshot (7)](https://user-images.githubusercontent.com/59964581/73768890-cf35c080-479f-11ea-9908-95ceb59271b8.png))
+
+
 ## Function clustering
+
 
 # SUB SYSTEMS IDENTIFIED
 |SL NO|SUB FUNCTIONS|
@@ -19,11 +25,6 @@
 |5.|Rotation of wheels to launch the balls|
 |6.|Launch the ball in given direction|
 |7.|If the balls are not available giving signal to the user|
-
-
-# FUNCTION TREE
-## FUNCTION TREE OF BALL LAUNCHER 
-![Screenshot (7)](https://user-images.githubusercontent.com/59964581/73768890-cf35c080-479f-11ea-9908-95ceb59271b8.png))
 
 
 # MORPHOLOGICAL CHART ESTABLISHING FUNCTIONS
