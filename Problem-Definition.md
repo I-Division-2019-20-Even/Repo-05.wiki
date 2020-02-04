@@ -37,7 +37,7 @@
 |3|Dimension of machine be 1.5*1.5*1.5 feet|
 |4|The weight of machine is less than 2 kg|
 
-## Establishing Function
+## Establishing Functions
 |sl.no|Functions|
 |-----|---------|
 |1|It should launch the ball|
