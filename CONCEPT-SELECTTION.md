@@ -11,4 +11,6 @@
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |PORTABILITY|8|0|-|0|DATUM|
-|SEMI AUTOMATIC|  | | | | |
+|SEMI AUTOMATIC|8|-|+|-|DATUM |
+|COST|7|+|0|+|DATUM|
+|EASE OF USE|6|++|+|0|DATUM|
