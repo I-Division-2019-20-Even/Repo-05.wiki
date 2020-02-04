@@ -19,25 +19,25 @@
 |CONCEPTS|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--------|----------|-----------|-------------|
 |CONCEPT 1|          |  | |
-| |PORTABILITY|0| | 
-| |SEMI AUTOMATIC|- | | 
-| |COST|+| | 
-| |EASE OF USE|++| | 
+| |PORTABILITY|0|Compare to datum both are portable | 
+| |SEMI AUTOMATIC|- |It depends mostly on user input | 
+| |COST|+|It cost less compare to datum.As datum requires motors| 
+| |EASE OF USE|++|It is more easier to handle compare to datum | 
 | CONCEPT 2| | | | 
-| | PORTABILITY|- | | 
-| |SEMI AUTOMATIC |+ | | 
-| |COST |0 | | 
-| |EASE OF USE |+ | | 
+| | PORTABILITY|- |It is have large size | 
+| |SEMI AUTOMATIC |+ |It works fine with less user input | 
+| |COST |0 | Both costs are same as both requires motors to perform function| 
+| |EASE OF USE |+ |It can be started by single input| 
 | CONCEPT 3 || | |  
-| |PORTABILITY |0 | | 
-| |SEMI AUTOMATIC |- | | 
-| |COST |+ | | 
-| |EASE OF USE |0 | | 
+| |PORTABILITY |0 | Compare to datum both are portable| 
+| |SEMI AUTOMATIC |- |It depends mostly on external force | 
+| |COST |+ | It costs less as it doesn't requires motors | 
+| |EASE OF USE |+ |It is easier to handle | 
 | CONCEPT 4| | | | | 
-| |PORTABILITY |DATUM | | 
-| |SEMI AUTOMATIC |DATUM  | |
-| |COST |DATUM | | 
-| |EASE OF USE |DATUM | | 
+| |PORTABILITY |DATUM |It is compact in size | 
+| |SEMI AUTOMATIC |DATUM  |It works on user input |
+| |COST |DATUM |It is manufactured within the given cost | 
+| |EASE OF USE |DATUM | It is handled easily as it has compact size| 
 
 # SELECTED DESIGN.
 ![WhatsApp Image 2020-02-04 at 9 05 55 PM (1)](https://user-images.githubusercontent.com/60043925/73766606-436e6500-479c-11ea-8c3d-49bfe9ad9e2d.jpeg)
