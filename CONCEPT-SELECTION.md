@@ -5,7 +5,7 @@
 |2.|Allow the balls at particular intervals|
 |3.|Speed controller|
 |4.|Indicate the ball passing|
-|5.|Rotation of wheels to launch the balls|
+|5.|Rotation of motors to launch the balls|
 |6.|Launch the ball in given direction|
 |7.|If the balls are not available giving signal to the user|
 
