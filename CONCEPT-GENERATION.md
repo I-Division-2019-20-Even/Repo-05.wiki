@@ -33,10 +33,10 @@
 # MORPHOLOGICAL CHART ESTABLISHING FUNCTIONS
 |SL NO|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|--------|------|------|------|------|
-|1|STORES THE BALL|RECATNGULAR SHAPED BALL HOLDER ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTl4mcRawQ99_k0fpWKpZLK8ti2YUoyKfLgtLKxoeGHB8CBlusT)|BASKET HOLDER ![](https://netsportsplus.com/PicUp_Gallery/images/13Whopper%20140.jpg)|CYLINDRICALPIPE ![](https://smhttp-ssl-18627.nexcesscdn.net/wp-content/uploads/2018/05/tube-bending-UK.jpg)|FUNNEL SHAPED BALL HOLDER![](https://images.denios.co.uk/catalog/product/2/6/synthetic-funnel-cylindrical-shape-o-120mm-ecd0.jpg) |
+|1|STORES THE BALL|RECATNGULAR SHAPED BASKET ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTl4mcRawQ99_k0fpWKpZLK8ti2YUoyKfLgtLKxoeGHB8CBlusT)|BASKET HOLDER ![](https://netsportsplus.com/PicUp_Gallery/images/13Whopper%20140.jpg)|CYLINDRICALPIPE ![](https://smhttp-ssl-18627.nexcesscdn.net/wp-content/uploads/2018/05/tube-bending-UK.jpg)|FUNNEL SHAPED BALL HOLDER![](https://images.denios.co.uk/catalog/product/2/6/synthetic-funnel-cylindrical-shape-o-120mm-ecd0.jpg) |
 |2|SENSING BALL|IR SENSOR ![](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SL1000_.jpg)| ULTRASONIC SENSOR![](https://images-na.ssl-images-amazon.com/images/I/81g9hfoOqZL._SL1500_.jpg)|PHOTOELECTRIC SENSOR ![](https://5.imimg.com/data5/XW/CH/MY-1526253/photoelectric-sensors-500x500.jpg)|
 |3|LAUNCHING THE BALL| STEPPER MOTOR![](https://potentiallabs.com/cart/image/cache/catalog/Stepper_motor-800x800.jpg)|SERVO MOTOR ![](https://www.jsumo.com/sg90-micro-servo-motor-1683-65-B.jpg)|DC MOTOR ![](https://imgaz1.staticbg.com/thumb/large/oaupload/banggood/images/D6/C2/ca93419d-da0f-420b-bc86-1eb04ec5dcf1.JPG)|
-|4|BALL EMPTY INDICATOR|LED LIGHT ![](https://n3.sdlcdn.com/imgs/h/s/d/DC-Micro-Motor-Small-LED-SDL171086543-6-7e33f.jpeg)|BEEP SOUND ![](https://i.ytimg.com/vi/RPfCZhvj1Ng/maxresdefault.jpg)|BUZZER SOUND ![](https://ae01.alicdn.com/kf/HTB13pk4jfNNTKJjSspfq6zXIFXaN/10PCS-TMB09A03-3V-Integrated-Active-buzzer-sound-9-5mm.jpg)|
+|4|INDICATOR|LED LIGHT ![](https://n3.sdlcdn.com/imgs/h/s/d/DC-Micro-Motor-Small-LED-SDL171086543-6-7e33f.jpeg)|BEEP SOUND ![](https://i.ytimg.com/vi/RPfCZhvj1Ng/maxresdefault.jpg)|BUZZER SOUND ![](https://ae01.alicdn.com/kf/HTB13pk4jfNNTKJjSspfq6zXIFXaN/10PCS-TMB09A03-3V-Integrated-Active-buzzer-sound-9-5mm.jpg)|
 
 # CONCEPT DESIGN 1
 ![IMAGE 1](https://user-images.githubusercontent.com/60043925/73758596-d0abbc80-4790-11ea-8422-5d49a164c466.jpeg))
