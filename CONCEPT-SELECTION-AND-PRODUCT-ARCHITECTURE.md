@@ -11,9 +11,12 @@
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |PORTABILITY|8|0|-|0|DATUM|
-|SEMI AUTOMATIC|8|-|+|-|DATUM |
+|SEMI AUTOMATIC|8|-|0|-|DATUM |
 |COST|7|+|0|+|DATUM|
-|EASE OF USE|6|++|+|0|DATUM|
+|EASE OF USE|6|0|+|0|DATUM|
+|+ score|   |7|6|0|0|
+|- score|   |-8|-8|-8|0|
+|Total score|  |-1|-2|-1|0|
 
 # JUSTIFICATIONS
 |CONCEPTS|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
