@@ -14,7 +14,7 @@
 |5.|user friendly?|yes|objective|
 |6.|Time taken to make a machine|2 months|constraint|
 |7.|cost?|less than 4000|constraint|
-|8.|size of machine|1.5*1.5*1.5 feet|constraint|
+|8.|size of machine|1.5 * 1.5 * 1.5 feet|constraint|
 |9.|weight of than machine|less than 2 kg|constraint|
 |10.|launch the ball|50 meter|function|
 |11.|speed controlling|moderate|function|
